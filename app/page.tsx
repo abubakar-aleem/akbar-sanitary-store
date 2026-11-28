@@ -20,16 +20,16 @@ export default function Home() {
           <div>
             <span className="eyebrow">Lahore · since {STORE.since}</span>
             <h1 className="display" style={{ marginTop: 20 }}>
-              <span className="l">Everything</span>
-              <span className="l accent-cobalt">that flows,</span>
-              <span className="l">delivered.</span>
+              <span className="l">Three decades</span>
+              <span className="l accent-cobalt">of craftsmanship</span>
+              <span className="l">in every fitting.</span>
             </h1>
             <p className="lead" style={{ marginTop: 26 }}>
-              Pipes, fittings, faucets, tanks and sanitary ware from authorized dealers of Dura, Popular, Turk Plast and IIL. Pick your items, send the list on WhatsApp, and we confirm price and stock.
+              Authorized dealers of Dura, Popular, Turk Plast and IIL, serving Lahore since {STORE.since}. Select your pieces, send your list on WhatsApp, and we confirm price and stock.
             </p>
             <div className="cta">
-              <Link href="/shop" className="btn btn-primary">Shop now <Arrow width={18} height={18} /></Link>
-              <Link href="/categories" className="btn">Browse categories</Link>
+              <Link href="/shop" className="btn btn-primary">Explore the collection <Arrow width={18} height={18} /></Link>
+              <Link href="/categories" className="btn">View our range</Link>
             </div>
             <div className="hero-stats">
               <div className="stat"><b>{yrs}+</b><span>Years trading</span></div>
