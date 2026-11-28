@@ -46,10 +46,10 @@ export default function Scene3D({ kind, progress, idle = false, scale = 1, class
     const key = new THREE.DirectionalLight(0xffffff, 2.2);
     key.position.set(3, 4, 5);
     scene.add(key);
-    const rim = new THREE.DirectionalLight(0xd4ff24, 2.4);
+    const rim = new THREE.DirectionalLight(0xe3bd63, 2.4);
     rim.position.set(-4, 1.5, -3);
     scene.add(rim);
-    const blue = new THREE.PointLight(0x2a6fe0, 18, 14);
+    const blue = new THREE.PointLight(0x3a63b8, 18, 14);
     blue.position.set(-3, -1, 3);
     scene.add(blue);
 

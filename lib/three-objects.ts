@@ -3,15 +3,15 @@ import type { ObjectKind } from './data';
 
 // Procedural stand-in 3D objects (no model files needed). When you later add real 3D models or
 // photos, only this file / the Scene3D component needs to change.
-const COBALT = 0x1558c9;
-const LIME = 0xd4ff24;
+const COBALT = 0x17306a;
+const LIME = 0xc9a54a;
 
 export function materials() {
   return {
     body: new THREE.MeshStandardMaterial({ color: COBALT, metalness: 0.78, roughness: 0.26 }),
     chrome: new THREE.MeshStandardMaterial({ color: 0xdfe6f2, metalness: 1, roughness: 0.14 }),
-    lime: new THREE.MeshStandardMaterial({ color: LIME, metalness: 0.15, roughness: 0.38 }),
-    dark: new THREE.MeshStandardMaterial({ color: 0x0a1226, metalness: 0.6, roughness: 0.4 }),
+    lime: new THREE.MeshStandardMaterial({ color: LIME, metalness: 0.75, roughness: 0.3 }),
+    dark: new THREE.MeshStandardMaterial({ color: 0x070f24, metalness: 0.6, roughness: 0.4 }),
   };
 }
 

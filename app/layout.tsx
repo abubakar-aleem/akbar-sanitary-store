@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   title: { default: 'Akbar Sanitary Store | Premium Plumbing & Sanitary Ware, Lahore', template: '%s | Akbar Sanitary Store' },
   description: 'Pipes, fittings, faucets, tanks and sanitary ware from authorized dealers of Dura, Popular, Turk Plast and IIL. Serving Lahore since 1994.',
 };
-export const viewport: Viewport = { themeColor: '#e3e6eb', width: 'device-width', initialScale: 1 };
+export const viewport: Viewport = { themeColor: '#f1ede6', width: 'device-width', initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
