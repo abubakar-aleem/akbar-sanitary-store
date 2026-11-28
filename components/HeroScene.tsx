@@ -60,6 +60,8 @@ export default function HeroScene({ images = {} }: { images?: Record<string, str
         <LazyScene key={cur.k} kind={cur.k} idle scale={1.05} />
       )}
       </div>
+      <span className="chip-float a">Authorized dealer</span>
+      <span className="chip-float b">Since 1994</span>
       <span className="tag">{cur.label}</span>
       <span className="tag r">{src ? 'Akbar Sanitary Store' : '3D · move your mouse'}</span>
     </div>

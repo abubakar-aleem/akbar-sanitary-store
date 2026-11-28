@@ -386,3 +386,24 @@ button.chip:hover { border-color: var(--lime); }
 /* hero headline: longer premium line, so a slightly smaller size keeps it to three clean lines */
 .hero h1.display { font-size: clamp(40px, 5.2vw, 76px); line-height: 0.98; text-wrap: initial; }
 .hero h1.display .l { white-space: nowrap; }
+
+/* ---------- home: story, pillars, who we serve, hero chips ---------- */
+.story-intro { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 56px; align-items: start; }
+.story-intro .lead { max-width: 56ch; }
+.addr { margin-top: 22px; font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; color: var(--muted); }
+.pillars { display: grid; gap: 18px; }
+.pillar { padding: 22px 26px; border-radius: var(--radius); background: var(--card); box-shadow: var(--raise-sm); display: grid; grid-template-columns: auto 1fr; column-gap: 18px; }
+.pillar .pn, .who-card .pn { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.14em; color: var(--lime); grid-row: span 2; padding-top: 4px; }
+.pillar h3 { font-family: var(--font-display); font-stretch: 78%; font-weight: 800; font-size: 22px; color: var(--ink); }
+.pillar p { color: var(--muted); font-size: 15px; margin-top: 4px; }
+.who-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.who-card { display: flex; flex-direction: column; gap: 12px; height: 100%; padding: 28px 26px; border-radius: var(--radius); background: var(--card); box-shadow: var(--raise); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.who-card:hover { transform: translateY(-6px); }
+.who-card .pn { grid-row: auto; padding: 0; }
+.who-card h3 { font-family: var(--font-display); font-stretch: 76%; font-weight: 800; font-size: 28px; color: var(--ink); line-height: 1; }
+.who-card p { color: var(--muted); font-size: 15px; flex: 1; }
+.chip-float { position: absolute; z-index: 3; padding: 8px 14px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink); background: rgba(248, 245, 239, 0.82); backdrop-filter: blur(8px); box-shadow: var(--raise-sm); transform: translateY(calc(var(--sp) * -34px)); }
+.chip-float.a { left: 20px; top: 20px; }
+.chip-float.b { right: 20px; top: 20px; background: rgba(201, 165, 74, 0.92); }
+@media (max-width: 1000px) { .who-grid { grid-template-columns: repeat(2, 1fr); } .story-intro { grid-template-columns: 1fr; gap: 34px; } }
+@media (max-width: 560px) { .who-grid { grid-template-columns: 1fr; } .pillar { padding: 18px 20px; } }

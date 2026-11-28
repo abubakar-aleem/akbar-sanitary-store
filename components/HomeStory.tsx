@@ -4,10 +4,10 @@ import LazyScene from './LazyScene';
 import type { ObjectKind } from '@/lib/data';
 
 const CHAPTERS: { kind: ObjectKind; kicker: string; title: string; body: string; chips: string[] }[] = [
-  { kind: 'pipe', kicker: 'Chapter 01', title: 'Pipes that last decades.', body: 'PPR-C, PVC and GI from Dura, Popular, Turk Plast and IIL. Hot and cold water, drainage, gas and electrical.', chips: ['PPR-C', 'UPVC', 'GI', 'Gas'] },
-  { kind: 'faucet', kicker: 'Chapter 02', title: 'Faucets with finish.', body: 'Basin and kitchen mixers, wall mixers, bib cocks and showers in chrome, brass and steel.', chips: ['Mixers', 'Bib cocks', 'Showers', 'Spindles'] },
-  { kind: 'tank', kicker: 'Chapter 03', title: 'Storage you can trust.', body: 'Water tanks from 125 to 3,000 litres and above, with fittings and covers to match.', chips: ['Dura', 'Prime Master', 'Suntuff', 'Master'] },
-  { kind: 'bowl', kicker: 'Chapter 04', title: 'Sanitary ware, complete.', body: 'Commodes, wash basins, flush systems and kitchen sinks, plus every fitting to install them.', chips: ['Commodes', 'Basins', 'Flush', 'Sinks'] },
+  { kind: 'pipe', kicker: 'Chapter 01', title: 'Pipes built to last decades.', body: 'PPR-C for hot and cold water, PVC for drainage, plus GI and gas pipes, with the fittings to complete every run. From Dura Flow, Popular, Turk Plast and IIL.', chips: ['PPR-C', 'UPVC', 'GI', 'Gas'] },
+  { kind: 'faucet', kicker: 'Chapter 02', title: 'Faucets with a finish worth showing.', body: 'Basin and kitchen mixers, wall mixers, bib cocks and showers in chrome, brass and steel.', chips: ['Mixers', 'Bib cocks', 'Showers', 'Spindles'] },
+  { kind: 'tank', kicker: 'Chapter 03', title: 'Water storage you can rely on.', body: 'Water tanks from 125 litres up to 3,000 litres and above, with fittings and covers to match.', chips: ['Dura', 'Prime Master', 'Suntuff', 'Master'] },
+  { kind: 'bowl', kicker: 'Chapter 04', title: 'Sanitary ware, start to finish.', body: 'Commodes, wash basins, flush systems and kitchen sinks, with every fitting needed to install them.', chips: ['Commodes', 'Basins', 'Flush', 'Sinks'] },
 ];
 
 export default function HomeStory() {

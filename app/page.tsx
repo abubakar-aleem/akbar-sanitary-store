@@ -43,6 +43,33 @@ export default function Home() {
 
       <Marquee items={['Dura Flow', 'Popular Pipes', 'Turk Plast', 'IIL', 'PPR-C', 'PVC', 'Faucets', 'Sanitary Ware']} />
 
+
+      <section className="section tight">
+        <div className="container">
+          <div className="story-intro">
+            <Reveal>
+              <span className="eyebrow">Our story</span>
+              <h2 className="h2" style={{ marginTop: 14 }}>A Lahore plumbing store, since {STORE.since}.</h2>
+              <p className="lead" style={{ marginTop: 20 }}>
+                For three decades, Akbar Sanitary Store has supplied homes, workshops and building sites with pipes, fittings, faucets, water tanks and sanitary ware. We are authorized dealers of Popular, Dura Flow, Turk Plast and IIL, so what you take home is the genuine product.
+              </p>
+              <p className="addr">Visit us: {STORE.address}</p>
+            </Reveal>
+            <div className="pillars">
+              {[
+                ['Genuine, authorized stock', 'Pipes and fittings from the brands we are authorized to sell, not look-alikes.'],
+                ['Prices you can see first', 'Every product shows an approximate price. We confirm the exact rate and stock on WhatsApp.'],
+                ['Order in minutes', 'Build your list on the site, send it on WhatsApp, and we take it from there.'],
+              ].map(([t, d], i) => (
+                <Reveal key={t} delay={i * 0.07}>
+                  <div className="pillar"><span className="pn">{pad2(i + 1)}</span><h3>{t}</h3><p>{d}</p></div>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="section">
         <div className="container">
           <div className="head">
@@ -69,12 +96,43 @@ export default function Home() {
 
       <HomeStory />
 
+      <section className="section tight">
+        <div className="container">
+          <div className="head">
+            <div>
+              <span className="eyebrow">Who we serve</span>
+              <h2 className="h2">Supplies for every kind of job.</h2>
+            </div>
+          </div>
+          <div className="who-grid">
+            {[
+              ['Homeowners', 'Building, renovating or fixing a leak? Find the right pipe, faucet or fitting, then send your list and we confirm size, price and stock.', 'Browse the range', '/shop'],
+              ['Plumbers', 'Fittings, valves and cocks across the common sizes, in one place and from trusted brands.', 'Find fittings', '/categories'],
+              ['Contractors', 'Send a full material list with quantities. We quote pipes, fittings, tanks and sanitary ware from a single supplier.', 'Request a quote', 'wa'],
+              ['Builders', 'Plan water supply, drainage, gas and sanitary ware together for a new build, with ranges that work as one system.', 'Talk to us', 'wa'],
+            ].map(([t, d, cta, href], i) => (
+              <Reveal key={t} delay={i * 0.06}>
+                {href === 'wa' ? (
+                  <a className="who-card" href={`https://wa.me/${STORE.whatsapp}?text=${encodeURIComponent(`Hello Akbar Sanitary Store! I am a ${t.toLowerCase().replace(/s$/, '')} and would like a quote.`)}`} target="_blank" rel="noopener noreferrer">
+                    <span className="pn">{pad2(i + 1)}</span><h3>{t}</h3><p>{d}</p><span className="pill-link">{cta} <Arrow width={16} height={16} /></span>
+                  </a>
+                ) : (
+                  <Link className="who-card" href={href}>
+                    <span className="pn">{pad2(i + 1)}</span><h3>{t}</h3><p>{d}</p><span className="pill-link">{cta} <Arrow width={16} height={16} /></span>
+                  </Link>
+                )}
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="section">
         <div className="container">
           <div className="head">
             <div>
-              <span className="eyebrow">On sale now</span>
-              <h2 className="h2">Featured picks.</h2>
+              <span className="eyebrow">Popular right now</span>
+              <h2 className="h2">Featured products.</h2>
             </div>
             <Link href="/shop" className="btn">View the shop <Arrow width={18} height={18} /></Link>
           </div>
@@ -94,7 +152,7 @@ export default function Home() {
           <div className="head">
             <div>
               <span className="eyebrow">Authorized dealer</span>
-              <h2 className="h2">Brands we stand behind.</h2>
+              <h2 className="h2">Trusted brands, genuine products.</h2>
             </div>
           </div>
           <div className="tri">
@@ -103,7 +161,7 @@ export default function Home() {
                 <Link href={`/partners/${p.slug}`} className="tcard">
                   <span className="n">{pad2(i + 1)}</span>
                   <h3 className="h3">{p.title.replace('International Industries Limited (IIL)', 'IIL')}</h3>
-                  <p>{p.cards.length} product ranges</p>
+                  <p>{p.cards.map((c) => c.title).join(' · ')}</p>
                   <span className="pill-link">See ranges <Arrow width={16} height={16} /></span>
                 </Link>
               </Reveal>
@@ -117,8 +175,8 @@ export default function Home() {
           <Reveal>
             <div className="cta-band">
               <span className="eyebrow" style={{ color: 'var(--lime)' }}>Need a quote?</span>
-              <h2 className="h2" style={{ margin: '16px 0 18px', maxWidth: '14ch' }}>Send your list. We reply fast.</h2>
-              <p style={{ color: '#aab2c5', maxWidth: '50ch', marginBottom: 28 }}>Share what you need on WhatsApp, quantities and sizes included, and we will confirm availability and the best price.</p>
+              <h2 className="h2" style={{ margin: '16px 0 18px', maxWidth: '14ch' }}>Send your list. We confirm the price.</h2>
+              <p style={{ color: '#aab2c5', maxWidth: '50ch', marginBottom: 28 }}>Share what you need on WhatsApp, with quantities and sizes. We confirm availability and the exact price before you commit to anything.</p>
               <a className="btn btn-lime" href={`https://wa.me/${STORE.whatsapp}`} target="_blank" rel="noopener noreferrer">Chat on WhatsApp <Arrow width={18} height={18} /></a>
             </div>
           </Reveal>
